@@ -52,7 +52,8 @@ s'importe depuis `~/.claude/CLAUDE.md`.
 
 - `/init` : Claude analyse le projet et propose un `CLAUDE.md` de départ.
 - `/memory` : voir et éditer les fichiers de mémoire chargés.
-- `#` en début de message : « retiens ça » → Claude propose de l'ajouter au CLAUDE.md.
+- « Ajoute ça au CLAUDE.md » : Claude écrit la ligne pour vous. Relisez-la. (Le raccourci
+  `#` en début de message n'existe plus depuis Claude Code 2.0.70.)
 
 ## Exercice
 

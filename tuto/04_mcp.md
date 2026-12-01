@@ -72,6 +72,15 @@ Règle pratique : **denylist**. Dans `settings.json`, `permissions.deny` peut in
 un serveur MCP entier (`"mcp__nom_serveur"`) ou un outil précis. Le deny gagne
 toujours sur l'allow. C'est votre garde-fou contre un outil branché par erreur.
 
+## Peu de serveurs
+
+Ne gardez branchés que les serveurs dont vous vous servez. Un serveur branché ajoute ses
+noms d'outils et ses consignes au contexte de chaque session, **même inutilisé**. C'est
+aussi une porte de plus vers l'extérieur.
+
+Dans `/mcp`, vous pouvez **désactiver** un serveur sans le supprimer : sa configuration
+reste. Faites le point une fois par mois. Voir `18_harnais.md`.
+
 ## Écrire un MCP minimal (pour comprendre)
 
 Le SDK officiel Python ou TypeScript permet un serveur en 20 lignes :

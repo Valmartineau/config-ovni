@@ -10,6 +10,9 @@
   plusieurs niveaux (utilisateur, projet, sous-dossier), concaténés.
 - **Contexte (fenêtre de)** : tout ce que le modèle « voit » : vos messages, ses réponses,
   les fichiers lus, les résultats d'outils. Limité. Se remplit. `/compact` le résume.
+- **Harnais** (*harness*) : tout ce qui entoure le modèle et le fait travailler : consignes,
+  outils, garde-fous, mémoire. Claude Code est un harnais ; votre configuration est la
+  partie que vous réglez, et qui s'entretient. Voir `tuto/18_harnais.md`.
 - **Hook** : commande exécutée **par Claude Code** (pas par le modèle) sur un événement.
   Fiable par construction. Peut injecter du contexte (exit 0) ou bloquer (exit 2).
 - **MCP** (Model Context Protocol) : standard pour brancher des outils externes sur un

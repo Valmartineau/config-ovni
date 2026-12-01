@@ -15,6 +15,19 @@ Vous aviez cloné le kit avec git ? Ouvrez `claude` dans ce dossier et dites
 
 ## Journal des versions
 
+### 2026-12-01 : le harnais
+
+- **`tuto/18_harnais.md`** : le **harnais**, c'est tout ce qui entoure le modèle (consignes,
+  outils, garde-fous, mémoire). Le tuto relie les briques du kit et donne **quatre gestes
+  d'entretien** : écrire chaque correction qui doit durer, trier ses règles, refaire son
+  `CLAUDE.md` quand il déborde, débrancher les outils qui ne servent pas.
+- **`tuto/04_mcp.md`** : section « Peu de serveurs » (désactiver un serveur sans le supprimer).
+- **`tuto/01_claude-md.md`** : le raccourci `#` a disparu de Claude Code ; on écrit
+  « ajoute ça au CLAUDE.md ».
+- **Glossaire** : entrée « Harnais ».
+
+Rien à installer. Aucun de vos réglages n'est modifié.
+
 ### 2026-11-24 : la boussole corrigée, le manuel à jour
 
 - **`skills/boussole/questions.md`** : en prisme Design, les questions de conception des

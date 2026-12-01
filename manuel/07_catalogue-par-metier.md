@@ -1,4 +1,4 @@
-<!-- Produit par outils/depuis_le_site.py à partir de la page Config OVNI (site a9c0064). Ne pas modifier à la main : relancer le script. -->
+<!-- Produit par outils/depuis_le_site.py à partir de la page Config OVNI (site 7bfe2f7). Ne pas modifier à la main : relancer le script. -->
 
 # 7. Le catalogue selon votre métier
 

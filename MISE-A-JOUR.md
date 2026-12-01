@@ -25,6 +25,7 @@ Vous aviez cloné le kit avec git ? Ouvrez `claude` dans ce dossier et dites
 - **`tuto/01_claude-md.md`** : le raccourci `#` a disparu de Claude Code ; on écrit
   « ajoute ça au CLAUDE.md ».
 - **Glossaire** : entrée « Harnais ».
+- **`manuel/`** : la brique MCP dit de garder peu de serveurs ; manuel régénéré depuis la page.
 
 Rien à installer. Aucun de vos réglages n'est modifié.
 

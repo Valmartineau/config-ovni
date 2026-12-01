@@ -1,4 +1,4 @@
-<!-- Produit par outils/depuis_le_site.py à partir de la page Config OVNI (site a9c0064). Ne pas modifier à la main : relancer le script. -->
+<!-- Produit par outils/depuis_le_site.py à partir de la page Config OVNI (site 7bfe2f7). Ne pas modifier à la main : relancer le script. -->
 
 # 1. Les notions
 
@@ -21,7 +21,7 @@ Claude Code est un agent dans votre terminal. Il repart de zéro à chaque sessi
 
 ### Un autre acteur travaille
 
-- **MCP** (Une porte vers un outil) : Un standard pour brancher des outils externes. Un serveur expose des fonctions, Claude les utilise comme les siennes. Où : `.mcp.json ou claude mcp add`.
+- **MCP** (Une porte vers un outil) : Un standard pour brancher des outils externes. Un serveur expose des fonctions, Claude les utilise comme les siennes. Gardez peu de serveurs : chacun ajoute ses outils à chaque session, même inutilisé. Dans /mcp, vous pouvez en désactiver un sans le supprimer. Où : `.mcp.json ou claude mcp add`.
 - **Sous-agent** (Un Claude contraint) : Une session enfant, avec son contexte et ses outils. Un relecteur sans droit d'écriture ne peut rien modifier, quoi qu'il décide. Où : `~/.claude/agents/<nom>.md`.
 - **Plugin** (Un paquet versionné) : Des skills, hooks, agents et MCP livrés ensemble. Installez-en un à la fois et lisez ce qu'il pose sur votre machine. Où : `/plugin`.
 
